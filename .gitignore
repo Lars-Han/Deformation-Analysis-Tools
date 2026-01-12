@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+*.csv
+*.txt
+*.pdf
+*.png
+*.jpg
+*.gif
+*.zip
